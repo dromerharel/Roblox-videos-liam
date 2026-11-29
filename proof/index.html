@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>Blocky town proof</title>
+<style>
+  @font-face {
+    font-family: "Rubik";
+    font-weight: 800;
+    src: url("/node_modules/@fontsource/rubik/files/rubik-hebrew-800-normal.woff2") format("woff2");
+    unicode-range: U+0590-05FF, U+FB1D-FB4F;
+  }
+  @font-face {
+    font-family: "Rubik";
+    font-weight: 800;
+    src: url("/node_modules/@fontsource/rubik/files/rubik-latin-800-normal.woff2") format("woff2");
+  }
+  html, body { margin: 0; padding: 0; background: #000; overflow: hidden; }
+  #stage { position: relative; width: 1080px; height: 1920px; }
+  canvas { display: block; }
+  #caption {
+    position: absolute; left: 60px; right: 60px; top: 1420px;
+    text-align: center; font-family: "Rubik", sans-serif; font-weight: 800;
+    font-size: 92px; line-height: 1.15; color: #fff;
+    -webkit-text-stroke: 14px #111; paint-order: stroke fill;
+    text-shadow: 0 8px 0 rgba(0,0,0,.35);
+  }
+  #caption .hl { color: #ffd23f; }
+</style>
+<script type="importmap">
+  { "imports": {
+      "three": "/node_modules/three/build/three.module.js",
+      "three/addons/": "/node_modules/three/examples/jsm/"
+  } }
+</script>
+</head>
+<body>
+  <div id="stage"><div id="caption"></div></div>
+  <script type="module" src="./scene.js"></script>
+</body>
+</html>

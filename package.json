@@ -1,0 +1,24 @@
+{
+  "name": "roblox-videos-liam",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dromerharel/roblox-videos-liam.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/dromerharel/roblox-videos-liam/issues"
+  },
+  "homepage": "https://github.com/dromerharel/roblox-videos-liam#readme",
+  "dependencies": {
+    "@fontsource/rubik": "^5.1.0",
+    "three": "^0.170.0"
+  }
+}
